@@ -1,0 +1,8 @@
+[tool.briefcase]
+project = "your_project_name"
+version = "0.1"
+description = "Your project description"
+authors = ["Your Name <your.email@example.com>"]
+
+[[tool.briefcase.app]]
+script = "crop_detection_app.py"
